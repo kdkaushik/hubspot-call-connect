@@ -1,0 +1,40 @@
+{
+    "name": "voipbuilder/hubspot-voip-integration",
+    "description": "PHP wrapper for integrating VoIP systems (3CX, Twilio, Asterisk, Grandstream, Telnyx, OpenSIPS, Kamailio) with HubSpot CRM",
+    "type": "library",
+    "keywords": ["hubspot", "voip", "3cx", "twilio", "asterisk", "crm", "integration"],
+    "homepage": "https://voipbuilder.com",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "KD Kaushik",
+            "email": "kdkaushik@gmail.com",
+            "homepage": "https://voipbuilder.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "hubspot/api-client": "^11.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "VoipBuilder\\HubSpot\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "VoipBuilder\\HubSpot\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "support": {
+        "email": "kdkaushik@gmail.com",
+        "source": "https://github.com/voipbuilder/hubspot-voip-integration"
+    }
+}
